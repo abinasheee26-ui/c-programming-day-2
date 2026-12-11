@@ -1,0 +1,32 @@
+
+#include <stdio.h>
+int main()
+{
+    float salary;
+
+    printf("Enter monthly salary: ");
+    scanf("%f", &salary);
+
+    if(salary < 15000 && salary >= 0)
+    {
+        printf("Low Income");
+    }
+    else if(salary <= 30000 && salary >= 15000)
+    {
+        printf("Middle Income");
+    }
+    else if(salary <= 60000 && salary > 30000)
+    {
+        printf("Upper Middle Income");
+    }
+    else if(salary > 60000)
+    {
+        printf("High Income");
+    }
+    else
+    {
+        printf("Invalid Salary");
+    }
+
+    return 0;
+}
